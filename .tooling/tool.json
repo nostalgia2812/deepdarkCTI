@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "id": "deepdarkCTI",
+  "name": "DeepDarkCTI",
+  "hub_manifest": "https://github.com/nostalgia2812/.github/blob/claude/tooling-filing-system-uG7Gs/.tooling/tool_manifest.json",
+  "category": "threat-intelligence",
+  "subcategory": "dark-web-intelligence",
+  "description": "Collection of cyber threat intelligence from the deep and dark web",
+  "language": "Markdown",
+  "license": "MIT",
+  "maintainer": "nostalgia2812",
+  "status": "active",
+  "priority": "medium",
+  "install": {
+    "git": "git clone https://github.com/nostalgia2812/deepdarkCTI.git"
+  },
+  "health_check": "test -d . && echo 'deepdarkCTI available'",
+  "update_frequency": "continuous",
+  "data_types": [
+    "ransomware-sites",
+    "dark-web-forums",
+    "threat-actor-infrastructure",
+    "ioc-feeds",
+    "paste-sites"
+  ],
+  "integrations": ["misp", "siem", "threat-feed-aggregators"],
+  "ci_integration": ".github/workflows/tool-validation.yml",
+  "documentation": "https://github.com/nostalgia2812/.github/blob/claude/tooling-filing-system-uG7Gs/TOOLS_INDEX.md#deepdarkcti",
+  "tags": ["threat-intelligence", "dark-web", "cti", "ioc", "feeds", "medium"],
+  "related_tools": [],
+  "last_updated": "2026-03-20"
+}
